@@ -1,9 +1,9 @@
 from enum import Enum
 
 import app
-import taskstatus as task
+import task as task
 import utility as utility
-import taskstatus as taskstatus
+import task as taskstatus
 import fileprocess as fileprocess
 
 class TaskType(Enum):

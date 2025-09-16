@@ -1,5 +1,5 @@
 import app
-import taskstatus as task
-import taskstatus as taskstatus
+import task as task
+import task as taskstatus
 import taskdetails as taskdetails
 import fileprocess as fileprocess

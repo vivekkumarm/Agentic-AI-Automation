@@ -1,7 +1,7 @@
 import app
-import taskstatus as task
+import task as task
 import utility as utility
-import taskstatus as taskstatus
+import task as taskstatus
 import taskdetails as taskdetails
 import fileprocess as fileprocess
 from dataclasses import dataclass
